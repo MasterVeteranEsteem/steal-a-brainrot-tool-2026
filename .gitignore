@@ -1,0 +1,8 @@
+# pgbb-fa9548
+vendor/
+target/
+.DS_Store
+*.exe
+.bundle/
+*.gem
+# 58at-a607
