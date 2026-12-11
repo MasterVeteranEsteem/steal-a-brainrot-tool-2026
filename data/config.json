@@ -1,0 +1,15 @@
+{
+  "build": "pgbb-fa9548",
+  "stack": [
+    "rust",
+    "go",
+    "ruby"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 801,
+  "rev": "hdrq-cc56"
+}
